@@ -1,5 +1,5 @@
 AlgoliaSearch Java client v2 was introduced to improve type safety, testability, and uses new features in Java 1.8. So the v2, drops support for Java 1.6 & 1.7.
-With all those improvements come incompatible changes with the first version of the client. 
+With all those improvements come some incompatible changes with the first version of the client. 
 This document is intended to the users of the v1.x of the client who choose to migrate their code from version 1.x to 2.x.
 
 Non-backward compatible changes are affecting all the existing functions from the `APIClient` and `Index` classes.
@@ -43,7 +43,7 @@ See the options in the [`APIClientBuilder`](./blob/master/algoliasearch-common/s
 
 ### Changed function signatures
 
-To standardize methods signatures, to add type safety and to uses java 1.8 features, some methods have changed their signature. 
+To standardise methods signatures, to add type safety and to uses java 1.8 features, some methods have changed their signature. 
 
 #### `Index` class
 - All methods returning `JSONObject` now returns real types
@@ -54,7 +54,7 @@ To standardize methods signatures, to add type safety and to uses java 1.8 featu
 - All `getXXX` methods now returns an `Optional<T>`
 
 #### `APIClient` class
-- All methods returning `JSONObject` now returns real types
+- All methods returning `JSONObject` now returns real types. You can still use `JSONObject` by using the (jackson-datatype-json-org library)[https://github.com/FasterXML/jackson-datatype-json-org]
 - `listIndexes` was renamed `listIndices`
 - `getLogs(int offset, int length)` was removed, use `getLogs(offset, length, LOG_ALL)`
 - `getLogs(int offset, int length, boolean onlyErrors)` was removed, use `getLogs(offset, length, LOG_ERROR)`
