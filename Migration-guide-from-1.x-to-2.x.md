@@ -46,7 +46,7 @@ See the options in the [`APIClientBuilder`](./blob/master/algoliasearch-common/s
 To standardise methods signatures, to add type safety and to uses java 1.8 features, some methods have changed their signature. 
 
 #### `Index` class
-- All methods returning `JSONObject` now returns real types
+- All methods returning `JSONObject` now returns real types. You can still use `JSONObject` by using the [jackson-datatype-json-org library](https://github.com/FasterXML/jackson-datatype-json-org)
 - All methods on `UserKey` are now just named `Key` (eg: `listUserKeys` => `listKeys`)
 - `searchDisjunctiveFaceting` was removed
 - `addObject(obj, objectId)` has its parameters swapped `index.addObject(objectId, obj)`
@@ -54,7 +54,7 @@ To standardise methods signatures, to add type safety and to uses java 1.8 featu
 - All `getXXX` methods now returns an `Optional<T>`
 
 #### `APIClient` class
-- All methods returning `JSONObject` now returns real types. You can still use `JSONObject` by using the (jackson-datatype-json-org library)[https://github.com/FasterXML/jackson-datatype-json-org]
+- All methods returning `JSONObject` now returns real types. You can still use `JSONObject` by using the [jackson-datatype-json-org library](https://github.com/FasterXML/jackson-datatype-json-org)
 - `listIndexes` was renamed `listIndices`
 - `getLogs(int offset, int length)` was removed, use `getLogs(offset, length, LOG_ALL)`
 - `getLogs(int offset, int length, boolean onlyErrors)` was removed, use `getLogs(offset, length, LOG_ERROR)`
