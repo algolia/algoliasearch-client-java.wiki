@@ -82,7 +82,7 @@ To standardise methods signatures, to add type safety and to uses java 1.8 featu
 
 - The `Index` class can now be parametrized with a concrete type. Use `client.initIndex("myIndex", MyPojo.class)`
 - Each method of the `Index` class now returns specific types based on the concrete type passed at creation time.
-- All serialization/deserialization is made with Jackson2, you can pass your own `ObjectMapper` to the builder. Changing it might result in unexpected result. You can find the one used in the interface `com.algolia.search.Defaults.DEFAULT_OBJECT_MAPPER`.
+- All serialization/deserialization is made with Jackson2, you can pass your own `ObjectMapper` to the builder. It's overriden with specific configuration, you can find the overrides in `com.algolia.search.Defaults.DEFAULT_OBJECT_MAPPER`.
 - Each method parameter that must not be `null` is now annotated with the annotation `@Nonnull` 
 - A `stream()` method is available to `IndexIterable`
 - In the `Query` class
